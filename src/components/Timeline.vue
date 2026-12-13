@@ -9,7 +9,7 @@ import image2018 from '@/assets/AydinMelRogers.jpg';
 import image2019 from '@/assets/AydinEEG.jpg';
 import image2020 from '@/assets/VNS.jpg';
 import image2023 from '@/assets/Aydin2023.jpg';
-import image2026 from '@/assets/AydinScholarship.png';
+import image2026 from '@/assets/AydinScholarship.jpg';
 
 const events = [
   { date: '2008', title: 'Aydin is Born', description: 'Aydin Leamen was born a healthy baby boy.', image: image2008 },
