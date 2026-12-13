@@ -44,7 +44,7 @@
     <section class="fundraiser" aria-labelledby="fundraiser-title">
       <div class="container container-xl">
         <div class="fundraiser-card">          <img
-            src="@/assets/AydinTankPull.png"
+            src="@/assets/AydinTankPull.jpg"
             alt="Aydin wearing an Epilepsy Matters shirt, standing in front of an armoured tank"
             class="fundraiser-image"
           />          <div class="fundraiser-body">
