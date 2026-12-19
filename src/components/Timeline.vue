@@ -47,11 +47,14 @@ onMounted(() => {
   }
 
   observer = new IntersectionObserver(
-    (entries) => {
+    // Use the observer passed to the callback rather than the module-level
+    // `observer`: teardown nulls that reference, and an entry queued before
+    // unmount can still fire afterwards, which would throw on `.unobserve`.
+    (entries, self) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
+          self.unobserve(entry.target);
         }
       });
     },

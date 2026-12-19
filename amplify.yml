@@ -23,7 +23,7 @@ frontend:
         - nvm install 20
         - nvm use 20
         - echo "Installing frontend dependencies"
-        - npm install --legacy-peer-deps
+        - npm ci
     build:
       commands:
         - echo "Running frontend build"
