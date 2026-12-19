@@ -20,5 +20,8 @@ jobs:
         with:
           node-version: 20
           cache: npm
-      - run: npm ci
+      # Install without running packages' install scripts, which CI doesn't
+      # need: esbuild ships its binary as an optional dependency, and fsevents
+      # is macOS-only. SonarCloud flags installs that run them.
+      - run: npm ci --ignore-scripts
       - run: npm run build
