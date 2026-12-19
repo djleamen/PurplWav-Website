@@ -17,7 +17,7 @@
     "vuetify": "^3.9.3"
   },
   "devDependencies": {
-    "@tsconfig/node20": "^20.1.4",
+    "@tsconfig/node20": "^20.1.11",
     "@types/node": "^22.13.9",
     "@types/vue-router": "^2.0.0",
     "@vitejs/plugin-vue": "^6.0.8",
