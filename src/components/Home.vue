@@ -51,7 +51,7 @@
             <span class="fundraiser-eyebrow">Want to pull a tank for a good cause?</span>
             <h2 id="fundraiser-title" class="fundraiser-title">Aydin's Purple Army: Tank Pull Challenge</h2>
             <p class="fundraiser-description">
-              On Saturday, October 17, our team takes on an 8-tonne tank, pulling it 200 feet
+              On Saturday, October 17, 2026, our team takes on an 8-tonne tank, pulling it 200 feet
               to raise funds for Epilepsy Durham Region. Every donation supports vital programs,
               resources, and mental health initiatives for people living with epilepsy.
             </p>
