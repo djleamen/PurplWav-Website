@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@tsconfig/node20": "^20.1.11",
-    "@types/node": "^22.13.9",
+    "@types/node": "^26.6.12",
     "@types/vue-router": "^2.0.0",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/tsconfig": "^0.9.1",
