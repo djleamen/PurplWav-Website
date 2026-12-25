@@ -14,7 +14,7 @@
     "@mdi/font": "^7.4.47",
     "vue": "^3.5.47",
     "vue-router": "^5.7.6",
-    "vuetify": "^3.9.3"
+    "vuetify": "^4.4.1"
   },
   "devDependencies": {
     "@tsconfig/node20": "^20.1.11",
